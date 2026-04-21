@@ -1,0 +1,2668 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Homstra — Brand Book 2026</title>
+<meta name="description" content="The official brand book for Homstra — D2C custom wardrobes, designed online." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+  /* ============================================================
+     HOMSTRA BRAND BOOK — STYLESHEET
+     ============================================================ */
+
+  :root {
+    /* Signature */
+    --ember: #EF5027;
+    --ember-soft: #F9A88D;
+    --ember-tint: #FCE1D6;
+    --ink: #23282E;
+    --ink-soft: #3E444B;
+
+    /* Pastel primary */
+    --cream: #F5EFE6;
+    --porcelain: #FBF8F3;
+    --sage: #C7D3B8;
+    --sage-deep: #A3B593;
+    --rose: #EFD3CE;
+    --rose-deep: #D9A9A1;
+    --powder: #CBDAE3;
+    --powder-deep: #9CB6C6;
+    --butter: #F3E4C2;
+    --blush: #E8B8A3;
+
+    /* Neutrals */
+    --chalk: #EEE9E0;
+    --stone: #928C84;
+    --stone-soft: #C5BFB6;
+
+    /* System */
+    --border: rgba(35, 40, 46, 0.08);
+    --border-strong: rgba(35, 40, 46, 0.18);
+    --shadow-sm: 0 1px 2px rgba(35, 40, 46, 0.04), 0 2px 8px rgba(35, 40, 46, 0.04);
+    --shadow-md: 0 4px 16px rgba(35, 40, 46, 0.06), 0 24px 48px rgba(35, 40, 46, 0.06);
+
+    /* Type */
+    --serif: "Fraunces", "Playfair Display", Georgia, serif;
+    --sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+
+    /* Rhythm */
+    --maxw: 1280px;
+    --gutter: 64px;
+  }
+
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--porcelain);
+    color: var(--ink);
+    font-family: var(--sans);
+    font-weight: 400;
+    font-size: 17px;
+    line-height: 1.65;
+    letter-spacing: -0.005em;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  img, svg { display: block; max-width: 100%; }
+
+  a { color: inherit; text-decoration: none; }
+
+  /* ----------- Layout primitives ----------- */
+
+  .page {
+    min-height: 100vh;
+    padding: 120px var(--gutter);
+    position: relative;
+    overflow: hidden;
+  }
+
+  .page--short { min-height: auto; padding: 140px var(--gutter); }
+
+  .container {
+    max-width: var(--maxw);
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  .eyebrow {
+    font-family: var(--sans);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--ember);
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .eyebrow::before {
+    content: "";
+    width: 28px; height: 1px;
+    background: var(--ember);
+  }
+
+  .section-title {
+    font-family: var(--serif);
+    font-weight: 300;
+    font-size: clamp(40px, 6vw, 84px);
+    line-height: 1.02;
+    letter-spacing: -0.035em;
+    color: var(--ink);
+    margin: 24px 0 32px;
+    font-variation-settings: "opsz" 144, "SOFT" 30;
+  }
+
+  .section-title em {
+    font-style: italic;
+    font-variation-settings: "opsz" 144, "SOFT" 100;
+    color: var(--ember);
+  }
+
+  .lede {
+    font-family: var(--serif);
+    font-weight: 300;
+    font-size: clamp(22px, 2.2vw, 28px);
+    line-height: 1.4;
+    color: var(--ink-soft);
+    max-width: 780px;
+    letter-spacing: -0.015em;
+  }
+
+  .page-number {
+    position: absolute;
+    top: 48px;
+    right: var(--gutter);
+    font-family: var(--sans);
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--stone);
+  }
+
+  .page-mark {
+    position: absolute;
+    top: 48px;
+    left: var(--gutter);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-family: var(--sans);
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--stone);
+  }
+
+  .page-mark .dot {
+    width: 8px; height: 8px;
+    background: var(--ember);
+    border-radius: 50%;
+  }
+
+  /* ============================================================
+     COVER
+     ============================================================ */
+
+  .cover {
+    background: linear-gradient(160deg, var(--cream) 0%, var(--rose) 48%, var(--blush) 100%);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .cover::before {
+    content: "";
+    position: absolute;
+    right: -12%; top: -12%;
+    width: 900px; height: 900px;
+    background: radial-gradient(circle, var(--butter) 0%, transparent 70%);
+    opacity: 0.7;
+    filter: blur(10px);
+  }
+
+  .cover::after {
+    content: "";
+    position: absolute;
+    left: -10%; bottom: -20%;
+    width: 900px; height: 900px;
+    background: radial-gradient(circle, var(--sage) 0%, transparent 70%);
+    opacity: 0.45;
+  }
+
+  .cover__top,
+  .cover__bottom {
+    position: relative;
+    z-index: 2;
+    padding: 56px var(--gutter);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: var(--sans);
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--ink);
+  }
+
+  .cover__center {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+    padding: 0 var(--gutter);
+    text-align: center;
+  }
+
+  .cover__logo {
+    width: 180px; height: 180px;
+    margin-bottom: 64px;
+    filter: drop-shadow(0 20px 40px rgba(239, 80, 39, 0.2));
+    animation: gentleFloat 6s ease-in-out infinite;
+  }
+
+  @keyframes gentleFloat {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-12px); }
+  }
+
+  .cover__title {
+    font-family: var(--serif);
+    font-weight: 300;
+    font-size: clamp(64px, 12vw, 160px);
+    line-height: 0.9;
+    letter-spacing: -0.055em;
+    color: var(--ink);
+    font-variation-settings: "opsz" 144, "SOFT" 20;
+  }
+
+  .cover__title em {
+    font-style: italic;
+    color: var(--ember);
+    font-variation-settings: "opsz" 144, "SOFT" 100;
+  }
+
+  .cover__subtitle {
+    margin-top: 40px;
+    font-family: var(--serif);
+    font-weight: 300;
+    font-style: italic;
+    font-size: clamp(20px, 2.4vw, 28px);
+    letter-spacing: -0.01em;
+    color: var(--ink-soft);
+    max-width: 560px;
+  }
+
+  .cover__meta {
+    margin-top: 96px;
+    display: flex;
+    gap: 64px;
+  }
+
+  .cover__meta > div {
+    text-align: left;
+  }
+
+  .cover__meta b {
+    display: block;
+    font-family: var(--sans);
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.24em;
+    text-transform: uppercase;
+    color: var(--stone);
+    margin-bottom: 6px;
+  }
+
+  .cover__meta span {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: 16px;
+    color: var(--ink);
+  }
+
+  /* ============================================================
+     CONTENTS / NAV
+     ============================================================ */
+
+  .contents {
+    background: var(--porcelain);
+  }
+
+  .contents__grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    margin-top: 72px;
+    border-top: 1px solid var(--border);
+  }
+
+  .contents__item {
+    padding: 28px 0;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: baseline;
+    gap: 24px;
+    transition: padding 0.3s ease;
+  }
+
+  .contents__item:hover { padding-left: 16px; }
+
+  .contents__item:nth-child(odd) { padding-right: 48px; border-right: 1px solid var(--border); }
+  .contents__item:nth-child(even) { padding-left: 48px; }
+
+  .contents__num {
+    font-family: var(--serif);
+    font-style: italic;
+    font-weight: 300;
+    font-size: 24px;
+    color: var(--ember);
+    width: 48px;
+  }
+
+  .contents__label {
+    font-family: var(--serif);
+    font-weight: 300;
+    font-size: 28px;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    flex: 1;
+  }
+
+  .contents__page {
+    font-family: var(--sans);
+    font-size: 12px;
+    letter-spacing: 0.2em;
+    color: var(--stone);
+  }
+
+  /* ============================================================
+     STORY
+     ============================================================ */
+
+  .story {
+    background: var(--cream);
+  }
+
+  .story__layout {
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 96px;
+    align-items: start;
+    margin-top: 48px;
+  }
+
+  .story__body p {
+    font-family: var(--serif);
+    font-weight: 300;
+    font-size: 22px;
+    line-height: 1.55;
+    letter-spacing: -0.015em;
+    color: var(--ink);
+    margin-bottom: 28px;
+  }
+
+  .story__body p:first-child::first-letter {
+    font-size: 84px;
+    font-weight: 300;
+    float: left;
+    line-height: 0.9;
+    padding: 8px 16px 0 0;
+    color: var(--ember);
+    font-style: italic;
+  }
+
+  .story__pull {
+    background: var(--porcelain);
+    padding: 56px 48px;
+    border-radius: 4px;
+    border-left: 2px solid var(--ember);
+  }
+
+  .story__pull .q {
+    font-family: var(--serif);
+    font-style: italic;
+    font-weight: 300;
+    font-size: 30px;
+    line-height: 1.35;
+    color: var(--ink);
+    letter-spacing: -0.02em;
+  }
+
+  .story__pull .who {
+    margin-top: 32px;
+    font-family: var(--sans);
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--stone);
+  }
+
+  /* ============================================================
+     ESSENCE
+     ============================================================ */
+
+  .essence {
+    background: var(--powder);
+    position: relative;
+  }
+
+  .essence::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(ellipse at top right, var(--porcelain) 0%, transparent 55%);
+    pointer-events: none;
+  }
+
+  .essence__container { position: relative; }
+
+  .essence__grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+    margin-top: 80px;
+  }
+
+  .pillar {
+    background: var(--porcelain);
+    padding: 48px 40px;
+    border-radius: 4px;
+    min-height: 340px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    box-shadow: var(--shadow-sm);
+    transition: transform 0.3s ease;
+  }
+
+  .pillar:hover { transform: translateY(-6px); }
+
+  .pillar__num {
+    font-family: var(--serif);
+    font-style: italic;
+    font-weight: 300;
+    font-size: 64px;
+    color: var(--ember);
+    line-height: 1;
+  }
+
+  .pillar__title {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: 28px;
+    letter-spacing: -0.02em;
+    margin: 8px 0 16px;
+    color: var(--ink);
+  }
+
+  .pillar__body {
+    font-family: var(--sans);
+    font-size: 15px;
+    line-height: 1.6;
+    color: var(--ink-soft);
+  }
+
+  .values-row {
+    margin-top: 72px;
+    padding-top: 56px;
+    border-top: 1px solid var(--border);
+    display: grid;
+    grid-template-columns: 180px 1fr;
+    gap: 48px;
+    align-items: start;
+  }
+
+  .values-row h4 {
+    font-family: var(--sans);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--stone);
+  }
+
+  .values-row ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px 48px;
+  }
+
+  .values-row li {
+    font-family: var(--serif);
+    font-weight: 300;
+    font-size: 24px;
+    color: var(--ink);
+    letter-spacing: -0.015em;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .values-row li em {
+    display: block;
+    font-family: var(--sans);
+    font-size: 14px;
+    font-style: normal;
+    line-height: 1.5;
+    color: var(--ink-soft);
+    margin-top: 8px;
+  }
+
+  /* ============================================================
+     LOGO
+     ============================================================ */
+
+  .logo-section {
+    background: var(--porcelain);
+  }
+
+  .logo-hero {
+    margin-top: 80px;
+    background: var(--cream);
+    padding: 120px 64px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    min-height: 480px;
+  }
+
+  .logo-hero__full {
+    width: 100%;
+    max-width: 560px;
+  }
+
+  .logo-hero__tag {
+    position: absolute;
+    bottom: 24px;
+    left: 32px;
+    font-family: var(--sans);
+    font-size: 10px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--stone);
+  }
+
+  .logo-variants {
+    margin-top: 48px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 24px;
+  }
+
+  .logo-card {
+    background: var(--cream);
+    padding: 64px 32px;
+    border-radius: 4px;
+    text-align: center;
+    min-height: 260px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    position: relative;
+  }
+
+  .logo-card--dark { background: var(--ink); }
+  .logo-card--accent { background: var(--ember); }
+
+  .logo-card svg,
+  .logo-card img { width: 120px; height: 120px; }
+
+  .logo-card__lbl {
+    position: absolute;
+    bottom: 16px;
+    left: 16px;
+    font-family: var(--sans);
+    font-size: 10px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--stone);
+  }
+
+  .logo-card--dark .logo-card__lbl { color: rgba(255, 255, 255, 0.5); }
+  .logo-card--accent .logo-card__lbl { color: rgba(255, 255, 255, 0.7); }
+
+  /* Clear space diagram */
+  .clearspace {
+    margin-top: 80px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 64px;
+    align-items: center;
+  }
+
+  .clearspace__diagram {
+    background: var(--cream);
+    padding: 80px;
+    border-radius: 4px;
+    position: relative;
+  }
+
+  .clearspace__svg {
+    width: 100%;
+    height: auto;
+  }
+
+  .clearspace__text h3 {
+    font-family: var(--serif);
+    font-weight: 300;
+    font-size: 36px;
+    letter-spacing: -0.02em;
+    margin-bottom: 20px;
+    color: var(--ink);
+  }
+
+  .clearspace__text p {
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--ink-soft);
+    margin-bottom: 20px;
+  }
+
+  .clearspace__text .key {
+    display: inline-block;
+    padding: 6px 14px;
+    background: var(--ember-tint);
+    color: var(--ember);
+    border-radius: 100px;
+    font-family: var(--sans);
+    font-size: 13px;
+    font-weight: 500;
+    letter-spacing: 0.02em;
+  }
+
+  /* Minimum sizes */
+  .minsize {
+    margin-top: 80px;
+    background: var(--cream);
+    padding: 64px;
+    border-radius: 4px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 48px;
+    align-items: end;
+    text-align: center;
+  }
+
+  .minsize__item img {
+    margin: 0 auto;
+  }
+
+  .minsize__item b {
+    display: block;
+    margin-top: 16px;
+    font-family: var(--sans);
+    font-weight: 500;
+    font-size: 13px;
+    color: var(--ink);
+  }
+
+  .minsize__item span {
+    display: block;
+    font-family: var(--sans);
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--stone);
+    margin-top: 4px;
+  }
+
+  /* Don'ts */
+  .donts {
+    margin-top: 80px;
+  }
+
+  .donts__grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+    margin-top: 32px;
+  }
+
+  .dont {
+    background: var(--cream);
+    aspect-ratio: 1;
+    border-radius: 4px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+  }
+
+  .dont svg { width: 60%; height: 60%; }
+
+  .dont__x {
+    position: absolute;
+    top: 12px; right: 12px;
+    width: 28px; height: 28px;
+    border-radius: 50%;
+    background: var(--ember);
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 14px;
+    font-weight: 500;
+  }
+
+  .dont__lbl {
+    position: absolute;
+    bottom: 16px; left: 16px; right: 16px;
+    font-family: var(--sans);
+    font-size: 12px;
+    line-height: 1.4;
+    color: var(--ink-soft);
+    text-align: left;
+  }
+
+  .dont--stretched svg { transform: scaleX(1.6); }
+  .dont--rotated svg { transform: rotate(18deg); }
+  .dont--recolor svg path { fill: #9CB6C6 !important; }
+  .dont--shadow svg { filter: drop-shadow(4px 6px 0 rgba(0, 0, 0, 0.3)); }
+
+  /* ============================================================
+     COLOR PALETTE
+     ============================================================ */
+
+  .palette {
+    background: var(--cream);
+  }
+
+  .palette__hero {
+    margin-top: 80px;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 24px;
+    height: 380px;
+  }
+
+  .swatch-big {
+    padding: 40px;
+    border-radius: 4px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+  }
+
+  .swatch-big .title {
+    font-family: var(--serif);
+    font-weight: 300;
+    font-size: 44px;
+    letter-spacing: -0.025em;
+  }
+
+  .swatch-big .codes {
+    display: flex;
+    gap: 32px;
+    font-family: var(--sans);
+    font-size: 12px;
+    letter-spacing: 0.1em;
+  }
+
+  .swatch-big .codes b {
+    display: block;
+    font-size: 10px;
+    letter-spacing: 0.22em;
+    opacity: 0.6;
+    margin-bottom: 4px;
+  }
+
+  .swatch-ember {
+    background: var(--ember);
+    color: #fff;
+  }
+
+  .swatch-ink {
+    background: var(--ink);
+    color: var(--porcelain);
+  }
+
+  .palette__row-label {
+    margin-top: 80px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+  }
+
+  .palette__row-label h3 {
+    font-family: var(--serif);
+    font-weight: 300;
+    font-size: 36px;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+  }
+
+  .palette__row-label span {
+    font-family: var(--sans);
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--stone);
+  }
+
+  .palette__grid {
+    margin-top: 32px;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 16px;
+  }
+
+  .swatch {
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .swatch__chip {
+    aspect-ratio: 4 / 5;
+    position: relative;
+  }
+
+  .swatch__meta {
+    background: var(--porcelain);
+    padding: 20px 18px;
+  }
+
+  .swatch__meta .nm {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: 18px;
+    color: var(--ink);
+    letter-spacing: -0.015em;
+  }
+
+  .swatch__meta .codes {
+    margin-top: 12px;
+    font-family: var(--sans);
+    font-size: 11px;
+    color: var(--stone);
+    letter-spacing: 0.06em;
+    line-height: 1.8;
+  }
+
+  .swatch__meta .codes b {
+    color: var(--ink);
+    font-weight: 500;
+  }
+
+  /* Color ratios */
+  .ratios {
+    margin-top: 80px;
+    padding: 56px 48px;
+    background: var(--porcelain);
+    border-radius: 4px;
+  }
+
+  .ratios h3 {
+    font-family: var(--serif);
+    font-weight: 300;
+    font-size: 32px;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+    margin-bottom: 32px;
+  }
+
+  .ratio-bar {
+    display: flex;
+    height: 72px;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .ratio-seg {
+    display: flex;
+    align-items: flex-end;
+    padding: 16px;
+    font-family: var(--sans);
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+  }
+
+  .ratio-legend {
+    margin-top: 20px;
+    display: flex;
+    gap: 32px;
+    flex-wrap: wrap;
+    font-family: var(--sans);
+    font-size: 13px;
+    color: var(--ink-soft);
+  }
+
+  .ratio-legend span { display: flex; align-items: center; gap: 8px; }
+  .ratio-legend i {
+    width: 12px; height: 12px;
+    border-radius: 2px;
+    display: inline-block;
+  }
+
+  /* ============================================================
+     TYPOGRAPHY
+     ============================================================ */
+
+  .typography {
+    background: var(--porcelain);
+  }
+
+  .type-showcase {
+    margin-top: 80px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+
+  .type-card {
+    background: var(--cream);
+    padding: 64px 56px;
+    border-radius: 4px;
+    min-height: 520px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .type-card__role {
+    font-family: var(--sans);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--ember);
+  }
+
+  .type-card__name-serif {
+    font-family: var(--serif);
+    font-weight: 300;
+    font-size: 120px;
+    line-height: 0.95;
+    letter-spacing: -0.05em;
+    color: var(--ink);
+    margin: 24px 0;
+    font-variation-settings: "opsz" 144, "SOFT" 30;
+  }
+
+  .type-card__name-sans {
+    font-family: var(--sans);
+    font-weight: 500;
+    font-size: 120px;
+    line-height: 0.95;
+    letter-spacing: -0.06em;
+    color: var(--ink);
+    margin: 24px 0;
+  }
+
+  .type-card__meta {
+    font-family: var(--sans);
+    font-size: 14px;
+    color: var(--ink-soft);
+    line-height: 1.7;
+  }
+
+  .type-card__meta b {
+    color: var(--ink);
+    font-weight: 500;
+  }
+
+  .type-card__weights {
+    margin-top: 16px;
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+  }
+
+  .weight-chip {
+    padding: 6px 12px;
+    background: var(--porcelain);
+    border-radius: 100px;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    color: var(--ink-soft);
+  }
+
+  /* Scale */
+  .type-scale {
+    margin-top: 80px;
+    padding-top: 64px;
+    border-top: 1px solid var(--border);
+  }
+
+  .scale-row {
+    display: grid;
+    grid-template-columns: 140px 1fr 180px;
+    gap: 40px;
+    align-items: baseline;
+    padding: 28px 0;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .scale-row__tag {
+    font-family: var(--sans);
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--ember);
+  }
+
+  .scale-row__sample {
+    color: var(--ink);
+    line-height: 1;
+  }
+
+  .scale-row__meta {
+    font-family: var(--sans);
+    font-size: 12px;
+    color: var(--stone);
+    letter-spacing: 0.06em;
+    text-align: right;
+  }
+
+  .s-h1 { font-family: var(--serif); font-weight: 300; font-size: 72px; letter-spacing: -0.04em; font-variation-settings: "opsz" 144; }
+  .s-h2 { font-family: var(--serif); font-weight: 300; font-size: 48px; letter-spacing: -0.03em; font-variation-settings: "opsz" 120; }
+  .s-h3 { font-family: var(--serif); font-weight: 400; font-size: 32px; letter-spacing: -0.02em; }
+  .s-h4 { font-family: var(--sans); font-weight: 500; font-size: 22px; letter-spacing: -0.01em; }
+  .s-body { font-family: var(--sans); font-weight: 400; font-size: 17px; line-height: 1.6; }
+  .s-small { font-family: var(--sans); font-weight: 500; font-size: 11px; letter-spacing: 0.22em; text-transform: uppercase; color: var(--stone); }
+
+  /* ============================================================
+     VOICE
+     ============================================================ */
+
+  .voice {
+    background: var(--sage);
+  }
+
+  .voice__intro {
+    max-width: 820px;
+  }
+
+  .voice__grid {
+    margin-top: 80px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 56px;
+  }
+
+  .voice__col {
+    background: var(--porcelain);
+    padding: 48px 40px;
+    border-radius: 4px;
+  }
+
+  .voice__col h4 {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: 28px;
+    letter-spacing: -0.02em;
+    margin-bottom: 8px;
+  }
+
+  .voice__col h4.yes { color: var(--ink); }
+  .voice__col h4.no { color: var(--stone); text-decoration: line-through; text-decoration-color: var(--ember); }
+
+  .voice__col p {
+    font-size: 14px;
+    color: var(--stone);
+    margin-bottom: 32px;
+  }
+
+  .voice__col ul {
+    list-style: none;
+  }
+
+  .voice__col li {
+    padding: 18px 0;
+    border-top: 1px solid var(--border);
+    font-family: var(--serif);
+    font-weight: 300;
+    font-size: 19px;
+    color: var(--ink);
+    letter-spacing: -0.015em;
+    line-height: 1.45;
+  }
+
+  .voice__col li:before {
+    content: "";
+    display: inline-block;
+    width: 8px; height: 8px;
+    border-radius: 50%;
+    background: var(--ember);
+    margin-right: 14px;
+    vertical-align: middle;
+  }
+
+  .voice__col--no li:before {
+    background: var(--stone-soft);
+  }
+
+  .voice-attributes {
+    margin-top: 80px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+  }
+
+  .attr {
+    background: var(--porcelain);
+    padding: 32px 24px;
+    border-radius: 4px;
+    text-align: center;
+  }
+
+  .attr b {
+    display: block;
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: 22px;
+    color: var(--ink);
+    margin-bottom: 8px;
+  }
+
+  .attr span {
+    font-family: var(--sans);
+    font-size: 13px;
+    color: var(--ink-soft);
+    line-height: 1.5;
+  }
+
+  /* ============================================================
+     PHOTOGRAPHY
+     ============================================================ */
+
+  .photo {
+    background: var(--cream);
+  }
+
+  .photo__grid {
+    margin-top: 80px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: 220px;
+    gap: 16px;
+  }
+
+  .shot {
+    border-radius: 4px;
+    overflow: hidden;
+    position: relative;
+  }
+
+  .shot::after {
+    content: attr(data-label);
+    position: absolute;
+    bottom: 12px; left: 16px;
+    font-family: var(--sans);
+    font-size: 10px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: rgba(255, 255, 255, 0.9);
+    background: rgba(35, 40, 46, 0.4);
+    padding: 6px 10px;
+    border-radius: 2px;
+    backdrop-filter: blur(8px);
+  }
+
+  .shot--wide { grid-column: span 2; }
+  .shot--tall { grid-row: span 2; }
+
+  .shot--1 { background: linear-gradient(135deg, #D9C8AC, #A88E6F); }
+  .shot--2 { background: linear-gradient(135deg, #C7D3B8, #8EA77E); }
+  .shot--3 { background: linear-gradient(135deg, #EFD3CE, #CFA39D); }
+  .shot--4 { background: linear-gradient(135deg, #CBDAE3, #8FAEC1); }
+  .shot--5 { background: linear-gradient(135deg, #F3E4C2, #D9B67B); }
+  .shot--6 { background: linear-gradient(135deg, #E8B8A3, #B47D62); }
+  .shot--7 { background: linear-gradient(135deg, #EEE9E0, #B9B2A5); }
+  .shot--8 { background: linear-gradient(135deg, #23282E, #4A525C); }
+
+  .photo__rules {
+    margin-top: 80px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+  }
+
+  .photo__rule {
+    padding-top: 32px;
+    border-top: 1px solid var(--border-strong);
+  }
+
+  .photo__rule .n {
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 48px;
+    font-weight: 300;
+    color: var(--ember);
+    line-height: 1;
+    margin-bottom: 16px;
+  }
+
+  .photo__rule h4 {
+    font-family: var(--serif);
+    font-size: 24px;
+    font-weight: 400;
+    letter-spacing: -0.02em;
+    margin-bottom: 12px;
+  }
+
+  .photo__rule p {
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--ink-soft);
+  }
+
+  /* ============================================================
+     ICONOGRAPHY
+     ============================================================ */
+
+  .icons {
+    background: var(--rose);
+  }
+
+  .icons__grid {
+    margin-top: 72px;
+    background: var(--porcelain);
+    border-radius: 4px;
+    padding: 48px;
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 32px;
+  }
+
+  .icon-cell {
+    aspect-ratio: 1;
+    background: var(--cream);
+    border-radius: 4px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    position: relative;
+    transition: background 0.3s ease;
+  }
+
+  .icon-cell:hover { background: var(--ember-tint); }
+
+  .icon-cell svg {
+    width: 100%;
+    height: 100%;
+    stroke: var(--ink);
+    stroke-width: 1.4;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    fill: none;
+  }
+
+  .icon-cell__lbl {
+    position: absolute;
+    bottom: -24px;
+    left: 0; right: 0;
+    text-align: center;
+    font-family: var(--sans);
+    font-size: 10px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--stone);
+  }
+
+  .icons__principles {
+    margin-top: 96px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 32px;
+  }
+
+  .icons__principle {
+    background: var(--porcelain);
+    padding: 32px;
+    border-radius: 4px;
+  }
+
+  .icons__principle b {
+    display: block;
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: 20px;
+    margin-bottom: 8px;
+  }
+
+  .icons__principle span {
+    font-size: 14px;
+    color: var(--ink-soft);
+    line-height: 1.6;
+  }
+
+  /* ============================================================
+     UI / COMPONENTS
+     ============================================================ */
+
+  .ui {
+    background: var(--porcelain);
+  }
+
+  .ui__grid {
+    margin-top: 80px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+  }
+
+  .ui-card {
+    background: var(--cream);
+    border-radius: 4px;
+    padding: 48px;
+    min-height: 340px;
+  }
+
+  .ui-card h4 {
+    font-family: var(--sans);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--stone);
+    margin-bottom: 32px;
+  }
+
+  .btn-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    align-items: center;
+  }
+
+  .btn {
+    font-family: var(--sans);
+    font-weight: 500;
+    font-size: 14px;
+    letter-spacing: 0.02em;
+    padding: 14px 28px;
+    border-radius: 100px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .btn--primary { background: var(--ember); color: #fff; }
+  .btn--primary:hover { background: #D94518; }
+  .btn--secondary { background: var(--ink); color: #fff; }
+  .btn--ghost { background: transparent; color: var(--ink); border: 1px solid var(--border-strong); }
+  .btn--ghost:hover { background: var(--chalk); }
+
+  .chip-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .chip {
+    padding: 8px 16px;
+    background: var(--porcelain);
+    border: 1px solid var(--border);
+    border-radius: 100px;
+    font-family: var(--sans);
+    font-size: 13px;
+    color: var(--ink);
+  }
+
+  .chip--active {
+    background: var(--ink);
+    color: var(--porcelain);
+    border-color: var(--ink);
+  }
+
+  .preset-card {
+    background: var(--porcelain);
+    border-radius: 6px;
+    padding: 24px;
+    box-shadow: var(--shadow-sm);
+  }
+
+  .preset-card__img {
+    background: linear-gradient(135deg, var(--butter), var(--blush));
+    aspect-ratio: 16 / 10;
+    border-radius: 4px;
+    margin-bottom: 20px;
+  }
+
+  .preset-card__name {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: 22px;
+    letter-spacing: -0.015em;
+  }
+
+  .preset-card__meta {
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+    margin-bottom: 16px;
+  }
+
+  .preset-card__meta .dot-chip {
+    font-size: 11px;
+    color: var(--stone);
+    padding: 4px 10px;
+    background: var(--cream);
+    border-radius: 100px;
+    letter-spacing: 0.04em;
+  }
+
+  .preset-card__price {
+    font-family: var(--serif);
+    font-size: 18px;
+    font-weight: 500;
+    color: var(--ember);
+  }
+
+  /* ============================================================
+     APPLICATIONS / MOCKUPS
+     ============================================================ */
+
+  .apps {
+    background: var(--butter);
+  }
+
+  .apps__grid {
+    margin-top: 80px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: 360px 360px;
+    gap: 24px;
+  }
+
+  .mock {
+    border-radius: 4px;
+    overflow: hidden;
+    position: relative;
+    box-shadow: var(--shadow-md);
+  }
+
+  .mock--wide { grid-column: span 2; }
+
+  .mock__label {
+    position: absolute;
+    top: 16px;
+    left: 16px;
+    font-family: var(--sans);
+    font-size: 10px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    background: rgba(255, 255, 255, 0.85);
+    padding: 6px 12px;
+    border-radius: 100px;
+    color: var(--ink);
+    backdrop-filter: blur(10px);
+    z-index: 3;
+  }
+
+  /* Business card mock */
+  .mock-card {
+    background: var(--cream);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .bizcard {
+    width: 320px;
+    height: 200px;
+    background: var(--porcelain);
+    border-radius: 4px;
+    padding: 24px;
+    box-shadow: 0 10px 30px rgba(35, 40, 46, 0.15);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+
+  .bizcard::before {
+    content: "";
+    position: absolute;
+    top: 20px; right: 20px;
+    width: 40px; height: 40px;
+    background-image: url("./assets/logo-symbol.svg");
+    background-size: contain;
+    background-repeat: no-repeat;
+  }
+
+  .bizcard .nm {
+    font-family: var(--serif);
+    font-weight: 400;
+    font-size: 20px;
+    letter-spacing: -0.015em;
+    color: var(--ink);
+  }
+
+  .bizcard .ti {
+    font-family: var(--sans);
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--stone);
+    margin-top: 4px;
+  }
+
+  .bizcard .ct {
+    font-family: var(--sans);
+    font-size: 12px;
+    color: var(--ink-soft);
+    line-height: 1.7;
+  }
+
+  /* Social post */
+  .mock-social {
+    background: var(--sage);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 32px;
+  }
+
+  .social-post {
+    width: 100%;
+    aspect-ratio: 1;
+    max-width: 300px;
+    background: var(--porcelain);
+    border-radius: 4px;
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+  }
+
+  .social-post img.sym {
+    width: 32px;
+  }
+
+  .social-post .title {
+    font-family: var(--serif);
+    font-weight: 300;
+    font-size: 32px;
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+    color: var(--ink);
+  }
+
+  .social-post .title em {
+    font-style: italic;
+    color: var(--ember);
+  }
+
+  .social-post .handle {
+    font-family: var(--sans);
+    font-size: 10px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--stone);
+  }
+
+  /* Packaging */
+  .mock-pack {
+    background: linear-gradient(140deg, var(--powder), var(--sage));
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .parcel {
+    width: 240px;
+    height: 240px;
+    background: var(--cream);
+    border-radius: 2px;
+    position: relative;
+    box-shadow: 0 20px 50px rgba(35, 40, 46, 0.2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: rotate(-4deg);
+  }
+
+  .parcel::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: repeating-linear-gradient(45deg, transparent, transparent 10px, var(--chalk) 10px, var(--chalk) 11px);
+    opacity: 0.4;
+  }
+
+  .parcel-tape {
+    width: 100%;
+    height: 48px;
+    background: var(--ember);
+    transform: rotate(0deg);
+    position: absolute;
+    top: 50%;
+    left: 0;
+    margin-top: -24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+    color: #fff;
+    font-family: var(--serif);
+    font-style: italic;
+    font-size: 14px;
+    letter-spacing: 0.1em;
+  }
+
+  .parcel-tape span {
+    white-space: nowrap;
+    opacity: 0.85;
+  }
+
+  /* Tote */
+  .mock-tote {
+    background: var(--ink);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .tote {
+    width: 200px;
+    height: 240px;
+    background: var(--cream);
+    position: relative;
+    border-radius: 2px 2px 8px 8px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+  }
+
+  .tote::before, .tote::after {
+    content: "";
+    position: absolute;
+    top: -48px;
+    width: 24px;
+    height: 60px;
+    border: 4px solid var(--cream);
+    border-bottom: none;
+    border-radius: 100px 100px 0 0;
+  }
+
+  .tote::before { left: 30px; }
+  .tote::after { right: 30px; }
+
+  .tote img { width: 40%; }
+
+  .tote .wd {
+    font-family: var(--serif);
+    font-weight: 300;
+    font-size: 28px;
+    letter-spacing: -0.02em;
+    color: var(--ember);
+  }
+
+  /* Web mock */
+  .mock-web {
+    background: var(--cream);
+    padding: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .web-frame {
+    width: 100%;
+    height: 100%;
+    background: var(--porcelain);
+    border-radius: 6px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .web-bar {
+    padding: 10px 16px;
+    display: flex;
+    gap: 6px;
+    background: var(--cream);
+    border-bottom: 1px solid var(--border);
+  }
+
+  .web-bar i {
+    width: 10px; height: 10px;
+    border-radius: 50%;
+    background: var(--chalk);
+  }
+
+  .web-body {
+    flex: 1;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 16px;
+  }
+
+  .web-body .logo-mini {
+    width: 28px;
+    margin-bottom: 12px;
+  }
+
+  .web-body h3 {
+    font-family: var(--serif);
+    font-weight: 300;
+    font-size: 36px;
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+  }
+
+  .web-body h3 em {
+    font-style: italic;
+    color: var(--ember);
+  }
+
+  .web-body p {
+    font-size: 12px;
+    color: var(--ink-soft);
+    max-width: 260px;
+  }
+
+  .web-body .cta {
+    display: inline-flex;
+    width: fit-content;
+    padding: 10px 18px;
+    background: var(--ember);
+    color: #fff;
+    border-radius: 100px;
+    font-family: var(--sans);
+    font-size: 11px;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    margin-top: 8px;
+  }
+
+  /* ============================================================
+     CLOSING
+     ============================================================ */
+
+  .closing {
+    background: linear-gradient(160deg, var(--ink) 0%, #0F1317 100%);
+    color: var(--porcelain);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .closing::before {
+    content: "";
+    position: absolute;
+    right: -20%; top: -20%;
+    width: 800px; height: 800px;
+    background: radial-gradient(circle, var(--ember) 0%, transparent 70%);
+    opacity: 0.25;
+  }
+
+  .closing::after {
+    content: "";
+    position: absolute;
+    left: -20%; bottom: -20%;
+    width: 800px; height: 800px;
+    background: radial-gradient(circle, var(--rose) 0%, transparent 70%);
+    opacity: 0.12;
+  }
+
+  .closing__top, .closing__bottom {
+    padding: 56px var(--gutter);
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: var(--sans);
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: rgba(255,255,255,0.5);
+  }
+
+  .closing__center {
+    flex: 1;
+    padding: 0 var(--gutter);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    z-index: 2;
+  }
+
+  .closing__sym {
+    width: 96px;
+    margin-bottom: 48px;
+    filter: brightness(0) invert(1);
+    opacity: 0.5;
+  }
+
+  .closing__title {
+    font-family: var(--serif);
+    font-weight: 300;
+    font-size: clamp(48px, 9vw, 120px);
+    line-height: 0.95;
+    letter-spacing: -0.045em;
+    color: var(--porcelain);
+    font-variation-settings: "opsz" 144, "SOFT" 40;
+    max-width: 1000px;
+  }
+
+  .closing__title em {
+    font-style: italic;
+    color: var(--ember-soft);
+    font-variation-settings: "opsz" 144, "SOFT" 100;
+  }
+
+  .closing__signoff {
+    margin-top: 56px;
+    font-family: var(--serif);
+    font-style: italic;
+    font-weight: 300;
+    font-size: 22px;
+    color: rgba(255,255,255,0.7);
+  }
+
+  /* ============================================================
+     Responsive
+     ============================================================ */
+
+  @media (max-width: 1024px) {
+    :root { --gutter: 40px; }
+    .story__layout { grid-template-columns: 1fr; gap: 48px; }
+    .essence__grid { grid-template-columns: 1fr; }
+    .type-showcase { grid-template-columns: 1fr; }
+    .palette__grid { grid-template-columns: repeat(3, 1fr); }
+    .photo__grid { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 180px; }
+    .donts__grid { grid-template-columns: repeat(2, 1fr); }
+    .logo-variants { grid-template-columns: 1fr; }
+    .values-row { grid-template-columns: 1fr; gap: 24px; }
+    .values-row ul { grid-template-columns: 1fr; }
+    .palette__hero { grid-template-columns: 1fr; height: auto; }
+    .swatch-big { min-height: 200px; }
+    .ui__grid { grid-template-columns: 1fr; }
+    .apps__grid { grid-template-columns: 1fr; grid-template-rows: repeat(5, 300px); }
+    .mock--wide { grid-column: span 1; }
+    .icons__grid { grid-template-columns: repeat(3, 1fr); }
+    .icons__principles { grid-template-columns: 1fr; }
+    .voice__grid { grid-template-columns: 1fr; }
+    .clearspace { grid-template-columns: 1fr; }
+    .minsize { grid-template-columns: repeat(2, 1fr); }
+    .voice-attributes { grid-template-columns: repeat(2, 1fr); }
+    .contents__grid { grid-template-columns: 1fr; }
+    .contents__item:nth-child(odd),
+    .contents__item:nth-child(even) { padding: 24px 0; border-right: none; border-bottom: 1px solid var(--border); }
+    .scale-row { grid-template-columns: 1fr; gap: 8px; }
+    .photo__rules { grid-template-columns: 1fr; }
+    .cover__meta { flex-direction: column; gap: 24px; margin-top: 64px; }
+  }
+
+  @media (max-width: 600px) {
+    :root { --gutter: 24px; }
+    .page { padding: 80px var(--gutter); }
+    .type-card__name-serif, .type-card__name-sans { font-size: 72px; }
+    .palette__grid { grid-template-columns: repeat(2, 1fr); }
+    .icons__grid { grid-template-columns: repeat(2, 1fr); }
+    .photo__grid { grid-template-columns: 1fr; }
+  }
+
+  /* ============================================================
+     Print
+     ============================================================ */
+
+  @media print {
+    .page, .cover, .closing { page-break-after: always; min-height: 100vh; }
+    .pillar:hover, .contents__item:hover { transform: none; }
+  }
+</style>
+</head>
+
+<body>
+
+<!-- ========================= COVER ========================= -->
+<section class="cover">
+  <div class="cover__top">
+    <span>Homstra · Brand Book</span>
+    <span>Volume 01 · 2026</span>
+  </div>
+
+  <div class="cover__center">
+    <img src="./assets/logo-symbol.svg" alt="Homstra symbol" class="cover__logo" />
+    <h1 class="cover__title">The Brand<br/><em>Book</em></h1>
+    <p class="cover__subtitle">A guide to how Homstra looks, sounds, and feels — for the people who help us build it.</p>
+
+    <div class="cover__meta">
+      <div>
+        <b>Prepared for</b>
+        <span>Homstra — Internal & Partners</span>
+      </div>
+      <div>
+        <b>Edition</b>
+        <span>v1.0 · April 2026</span>
+      </div>
+      <div>
+        <b>Author</b>
+        <span>Design, Tandemloop</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="cover__bottom">
+    <span>Confidential</span>
+    <span>Design · Identity · Systems</span>
+  </div>
+</section>
+
+<!-- ========================= CONTENTS ========================= -->
+<section class="page contents">
+  <span class="page-mark"><span class="dot"></span>Homstra Brand Book</span>
+  <span class="page-number">02 / 12</span>
+
+  <div class="container">
+    <div class="eyebrow">Contents</div>
+    <h2 class="section-title">What's <em>inside</em></h2>
+    <p class="lede">Twelve chapters on how to dress the brand — from the symbol and the grid to the voice, the photography, and the way a parcel lands on a customer's doorstep.</p>
+
+    <div class="contents__grid">
+      <a href="#story" class="contents__item"><span class="contents__num">01</span><span class="contents__label">Our Story</span><span class="contents__page">03</span></a>
+      <a href="#essence" class="contents__item"><span class="contents__num">02</span><span class="contents__label">Essence & Values</span><span class="contents__page">04</span></a>
+      <a href="#logo" class="contents__item"><span class="contents__num">03</span><span class="contents__label">Logo System</span><span class="contents__page">05</span></a>
+      <a href="#color" class="contents__item"><span class="contents__num">04</span><span class="contents__label">Color Palette</span><span class="contents__page">06</span></a>
+      <a href="#type" class="contents__item"><span class="contents__num">05</span><span class="contents__label">Typography</span><span class="contents__page">07</span></a>
+      <a href="#voice" class="contents__item"><span class="contents__num">06</span><span class="contents__label">Voice & Tone</span><span class="contents__page">08</span></a>
+      <a href="#icons" class="contents__item"><span class="contents__num">07</span><span class="contents__label">Iconography</span><span class="contents__page">09</span></a>
+      <a href="#photo" class="contents__item"><span class="contents__num">08</span><span class="contents__label">Photography</span><span class="contents__page">10</span></a>
+      <a href="#ui" class="contents__item"><span class="contents__num">09</span><span class="contents__label">Digital & UI</span><span class="contents__page">11</span></a>
+      <a href="#apps" class="contents__item"><span class="contents__num">10</span><span class="contents__label">In The Wild</span><span class="contents__page">12</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ========================= STORY ========================= -->
+<section id="story" class="page story">
+  <span class="page-mark"><span class="dot"></span>01 · Our Story</span>
+  <span class="page-number">03 / 12</span>
+
+  <div class="container">
+    <div class="eyebrow">Chapter 01</div>
+    <h2 class="section-title">A wardrobe,<br/><em>finally</em> yours.</h2>
+
+    <div class="story__layout">
+      <div class="story__body">
+        <p>Buying custom furniture in India has always been the same story — weeks of carpenter visits, vague quotes on a scrap of paper, a showroom salesperson trying to upsell, and a finished piece that never quite matches what you had in your head.</p>
+        <p>Homstra rewrites that story. We are a direct-to-consumer custom wardrobe brand, built for a generation that would rather design online than spend a Saturday at a showroom. Open the configurator, choose a style, pick your dimensions, see your piece rendered in real-time 3D, get an honest price, and order in minutes. We manufacture and deliver in one to two weeks.</p>
+        <p>No middlemen. No callbacks. No "we'll send someone over." Just a space you designed yourself — and a wardrobe that proves it.</p>
+      </div>
+
+      <aside class="story__pull">
+        <p class="q">"Design the furniture you actually want. Not the one the salesperson wants you to want."</p>
+        <p class="who">— The Homstra Promise</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ========================= ESSENCE ========================= -->
+<section id="essence" class="page essence">
+  <span class="page-mark"><span class="dot"></span>02 · Essence</span>
+  <span class="page-number">04 / 12</span>
+
+  <div class="container essence__container">
+    <div class="eyebrow">Chapter 02</div>
+    <h2 class="section-title">The three <em>pillars</em>.</h2>
+    <p class="lede">Every decision we make — a word on the site, a hinge on a door — traces back to one of these three.</p>
+
+    <div class="essence__grid">
+      <div class="pillar">
+        <div>
+          <div class="pillar__num">01</div>
+          <h3 class="pillar__title">Purpose</h3>
+        </div>
+        <p class="pillar__body">Put the design power back in the customer's hands. Make custom furniture as simple to order as a pair of sneakers, without sacrificing the craft.</p>
+      </div>
+      <div class="pillar">
+        <div>
+          <div class="pillar__num">02</div>
+          <h3 class="pillar__title">Vision</h3>
+        </div>
+        <p class="pillar__body">A home where every piece was chosen, not settled for. Where "custom" isn't a luxury tax — it's the default.</p>
+      </div>
+      <div class="pillar">
+        <div>
+          <div class="pillar__num">03</div>
+          <h3 class="pillar__title">Mission</h3>
+        </div>
+        <p class="pillar__body">Ship the most delightful online furniture configurator in the country, backed by manufacturing that can keep up with the design.</p>
+      </div>
+    </div>
+
+    <div class="values-row">
+      <h4>Values we live by</h4>
+      <ul>
+        <li>Honest by default <em>Prices visible, materials named, trade-offs spelled out.</em></li>
+        <li>Self-serve first <em>If the customer can do it alone, don't make them call.</em></li>
+        <li>Designed, not decorated <em>Every element earns its place on the page.</em></li>
+        <li>Delivered like it matters <em>The box opens like a gift, not like a grocery order.</em></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ========================= LOGO ========================= -->
+<section id="logo" class="page logo-section">
+  <span class="page-mark"><span class="dot"></span>03 · Logo System</span>
+  <span class="page-number">05 / 12</span>
+
+  <div class="container">
+    <div class="eyebrow">Chapter 03</div>
+    <h2 class="section-title">The <em>mark</em>.</h2>
+    <p class="lede">A stylised folding wardrobe — two doors ajar, a shelf inside, a dot that says <em>here</em>. It's a room you can step into. It's also a tiny glyph that lives well at 16 pixels on a tab bar.</p>
+
+    <div class="logo-hero">
+      <img src="./assets/logo-full.svg" alt="Homstra wordmark" class="logo-hero__full" />
+      <span class="logo-hero__tag">Primary lockup · horizontal</span>
+    </div>
+
+    <div class="logo-variants">
+      <div class="logo-card">
+        <img src="./assets/logo-symbol.svg" alt="Ember symbol on cream" />
+        <span class="logo-card__lbl">Symbol · on cream</span>
+      </div>
+      <div class="logo-card logo-card--dark">
+        <img src="./assets/logo-symbol.svg" alt="Ember symbol on ink" />
+        <span class="logo-card__lbl">Symbol · on ink</span>
+      </div>
+      <div class="logo-card logo-card--accent">
+        <img src="./assets/logo-symbol.svg" alt="Symbol on ember" style="filter: brightness(0) invert(1);" />
+        <span class="logo-card__lbl">Symbol · reversed</span>
+      </div>
+    </div>
+
+    <!-- Clear space -->
+    <div class="clearspace">
+      <div class="clearspace__diagram">
+        <svg class="clearspace__svg" viewBox="0 0 600 400" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+              <path d="M 20 0 L 0 0 0 20" fill="none" stroke="rgba(35,40,46,0.08)" stroke-width="1"/>
+            </pattern>
+          </defs>
+          <rect width="600" height="400" fill="url(#grid)"/>
+          <!-- Clearspace dashed frame -->
+          <rect x="140" y="80" width="320" height="240" fill="none" stroke="#EF5027" stroke-width="1.2" stroke-dasharray="4 6"/>
+          <!-- Logo frame -->
+          <rect x="220" y="140" width="160" height="120" fill="rgba(239,80,39,0.06)" stroke="rgba(35,40,46,0.18)" stroke-width="0.8"/>
+          <image href="./assets/logo-symbol.svg" x="260" y="150" width="80" height="100" />
+          <!-- X measurement -->
+          <line x1="140" y1="60" x2="220" y2="60" stroke="#23282E" stroke-width="1"/>
+          <text x="180" y="50" text-anchor="middle" font-family="Inter" font-size="11" fill="#23282E" letter-spacing="1.5">X</text>
+          <line x1="380" y1="60" x2="460" y2="60" stroke="#23282E" stroke-width="1"/>
+          <text x="420" y="50" text-anchor="middle" font-family="Inter" font-size="11" fill="#23282E" letter-spacing="1.5">X</text>
+          <line x1="80" y1="140" x2="80" y2="220" stroke="#23282E" stroke-width="1"/>
+          <text x="70" y="184" text-anchor="end" font-family="Inter" font-size="11" fill="#23282E" letter-spacing="1.5">X</text>
+        </svg>
+      </div>
+      <div class="clearspace__text">
+        <span class="key">Rule of X</span>
+        <h3>Leave it some room to breathe.</h3>
+        <p>Clear space around the logo equals <b>X</b>, where X is the height of the dot inside the symbol. Nothing — no type, no edge, no image — enters this zone.</p>
+        <p>The mark is a threshold. Treat it like one.</p>
+      </div>
+    </div>
+
+    <!-- Minimum sizes -->
+    <div class="minsize">
+      <div class="minsize__item">
+        <img src="./assets/logo-symbol.svg" alt="" style="width: 96px;" />
+        <b>96 px</b>
+        <span>Hero / Packaging</span>
+      </div>
+      <div class="minsize__item">
+        <img src="./assets/logo-symbol.svg" alt="" style="width: 48px;" />
+        <b>48 px</b>
+        <span>Web header</span>
+      </div>
+      <div class="minsize__item">
+        <img src="./assets/logo-symbol.svg" alt="" style="width: 32px;" />
+        <b>32 px</b>
+        <span>App icon</span>
+      </div>
+      <div class="minsize__item">
+        <img src="./assets/logo-symbol.svg" alt="" style="width: 20px;" />
+        <b>20 px</b>
+        <span>Minimum — stop here</span>
+      </div>
+    </div>
+
+    <!-- Don'ts -->
+    <div class="donts">
+      <div class="eyebrow" style="color: var(--ink);">Don't</div>
+      <h3 style="font-family: var(--serif); font-weight: 300; font-size: 44px; letter-spacing: -0.025em; margin-top: 16px;">Small things that break a small mark.</h3>
+
+      <div class="donts__grid">
+        <div class="dont dont--stretched">
+          <span class="dont__x">×</span>
+          <img src="./assets/logo-symbol.svg" alt="" />
+          <span class="dont__lbl">Don't stretch or distort.</span>
+        </div>
+        <div class="dont dont--rotated">
+          <span class="dont__x">×</span>
+          <img src="./assets/logo-symbol.svg" alt="" />
+          <span class="dont__lbl">Don't rotate the mark.</span>
+        </div>
+        <div class="dont dont--shadow">
+          <span class="dont__x">×</span>
+          <img src="./assets/logo-symbol.svg" alt="" />
+          <span class="dont__lbl">Don't add drop shadows or effects.</span>
+        </div>
+        <div class="dont" style="background: var(--rose);">
+          <span class="dont__x">×</span>
+          <img src="./assets/logo-symbol.svg" alt="" />
+          <span class="dont__lbl">Don't place ember on low-contrast pastels.</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================= COLOR ========================= -->
+<section id="color" class="page palette">
+  <span class="page-mark"><span class="dot"></span>04 · Color</span>
+  <span class="page-number">06 / 12</span>
+
+  <div class="container">
+    <div class="eyebrow">Chapter 04</div>
+    <h2 class="section-title">Warm,<br/><em>quiet,</em> alive.</h2>
+    <p class="lede">A soft pastel system grounded in cream, lit up by a single, committed orange. The pastels are the room. The Ember is the light coming through the window.</p>
+
+    <!-- Primary hero -->
+    <div class="palette__hero">
+      <div class="swatch-big swatch-ember">
+        <div>
+          <div class="eyebrow" style="color: rgba(255,255,255,0.7);">Signature</div>
+          <div class="title">Homstra Ember</div>
+        </div>
+        <div class="codes">
+          <div><b>Hex</b>#EF5027</div>
+          <div><b>RGB</b>239 · 80 · 39</div>
+          <div><b>CMYK</b>0 · 78 · 92 · 0</div>
+          <div><b>Pantone</b>172 C</div>
+        </div>
+      </div>
+      <div class="swatch-big swatch-ink">
+        <div>
+          <div class="eyebrow" style="color: rgba(255,255,255,0.7);">Anchor</div>
+          <div class="title">Ink</div>
+        </div>
+        <div class="codes">
+          <div><b>Hex</b>#23282E</div>
+          <div><b>RGB</b>35 · 40 · 46</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Pastel row -->
+    <div class="palette__row-label">
+      <h3>Pastel Primaries</h3>
+      <span>The room · Use liberally</span>
+    </div>
+
+    <div class="palette__grid">
+      <div class="swatch">
+        <div class="swatch__chip" style="background: #F5EFE6;"></div>
+        <div class="swatch__meta"><div class="nm">Cream</div><div class="codes"><b>#F5EFE6</b><br/>245 · 239 · 230</div></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch__chip" style="background: #C7D3B8;"></div>
+        <div class="swatch__meta"><div class="nm">Sage</div><div class="codes"><b>#C7D3B8</b><br/>199 · 211 · 184</div></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch__chip" style="background: #EFD3CE;"></div>
+        <div class="swatch__meta"><div class="nm">Dusty Rose</div><div class="codes"><b>#EFD3CE</b><br/>239 · 211 · 206</div></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch__chip" style="background: #CBDAE3;"></div>
+        <div class="swatch__meta"><div class="nm">Powder Blue</div><div class="codes"><b>#CBDAE3</b><br/>203 · 218 · 227</div></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch__chip" style="background: #F3E4C2;"></div>
+        <div class="swatch__meta"><div class="nm">Butter</div><div class="codes"><b>#F3E4C2</b><br/>243 · 228 · 194</div></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch__chip" style="background: #E8B8A3;"></div>
+        <div class="swatch__meta"><div class="nm">Blush Terracotta</div><div class="codes"><b>#E8B8A3</b><br/>232 · 184 · 163</div></div>
+      </div>
+    </div>
+
+    <!-- Neutrals row -->
+    <div class="palette__row-label">
+      <h3>Neutrals</h3>
+      <span>The bones · Text, rules, lines</span>
+    </div>
+
+    <div class="palette__grid">
+      <div class="swatch">
+        <div class="swatch__chip" style="background: #FBF8F3;"></div>
+        <div class="swatch__meta"><div class="nm">Porcelain</div><div class="codes"><b>#FBF8F3</b><br/>Default surface</div></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch__chip" style="background: #EEE9E0;"></div>
+        <div class="swatch__meta"><div class="nm">Chalk</div><div class="codes"><b>#EEE9E0</b><br/>Dividers</div></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch__chip" style="background: #C5BFB6;"></div>
+        <div class="swatch__meta"><div class="nm">Stone Soft</div><div class="codes"><b>#C5BFB6</b><br/>Disabled</div></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch__chip" style="background: #928C84;"></div>
+        <div class="swatch__meta"><div class="nm">Stone</div><div class="codes"><b>#928C84</b><br/>Secondary text</div></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch__chip" style="background: #3E444B;"></div>
+        <div class="swatch__meta"><div class="nm">Ink Soft</div><div class="codes"><b>#3E444B</b><br/>Body copy</div></div>
+      </div>
+      <div class="swatch">
+        <div class="swatch__chip" style="background: #23282E;"></div>
+        <div class="swatch__meta"><div class="nm">Ink</div><div class="codes"><b>#23282E</b><br/>Display, anchors</div></div>
+      </div>
+    </div>
+
+    <!-- Ratios -->
+    <div class="ratios">
+      <h3>How to mix them — the 60 · 30 · 10 rule</h3>
+      <div class="ratio-bar">
+        <div class="ratio-seg" style="flex: 60; background: #F5EFE6; color: var(--ink);">60% · Cream &amp; Porcelain</div>
+        <div class="ratio-seg" style="flex: 30; background: #23282E; color: var(--porcelain);">30% · Ink &amp; pastel accent</div>
+        <div class="ratio-seg" style="flex: 10; background: #EF5027; color: #fff;">10% · Ember</div>
+      </div>
+      <div class="ratio-legend">
+        <span><i style="background:#F5EFE6;"></i> Base — surfaces, backgrounds</span>
+        <span><i style="background:#23282E;"></i> Type &amp; rules — serious things</span>
+        <span><i style="background:#EF5027;"></i> Ember — CTAs, one thing per screen</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================= TYPOGRAPHY ========================= -->
+<section id="type" class="page typography">
+  <span class="page-mark"><span class="dot"></span>05 · Typography</span>
+  <span class="page-number">07 / 12</span>
+
+  <div class="container">
+    <div class="eyebrow">Chapter 05</div>
+    <h2 class="section-title">Words that <em>wear</em> well.</h2>
+    <p class="lede">A variable serif with a soft jaw, paired with a clean geometric sans. Fraunces carries the feeling; Inter carries the information.</p>
+
+    <div class="type-showcase">
+      <div class="type-card">
+        <div>
+          <span class="type-card__role">Display · Headlines</span>
+          <div class="type-card__name-serif">Fraunces</div>
+        </div>
+        <div class="type-card__meta">
+          <b>Modern serif · variable · editorial</b>
+          <p style="margin-top: 8px;">Used for headlines, hero statements, quotes, and product names. Italic cut is the signature — reserve it for emphasis and brand voice.</p>
+          <div class="type-card__weights">
+            <span class="weight-chip">Light 300</span>
+            <span class="weight-chip">Regular 400</span>
+            <span class="weight-chip">Medium 500</span>
+            <span class="weight-chip">Italic variable</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="type-card">
+        <div>
+          <span class="type-card__role">Text · Body & UI</span>
+          <div class="type-card__name-sans">Inter</div>
+        </div>
+        <div class="type-card__meta">
+          <b>Geometric sans · screen-optimised</b>
+          <p style="margin-top: 8px;">Used for everything functional — body copy, product descriptions, form fields, navigation, labels, prices. Prefers tight tracking at display sizes and open letter-spacing for small caps.</p>
+          <div class="type-card__weights">
+            <span class="weight-chip">Light 300</span>
+            <span class="weight-chip">Regular 400</span>
+            <span class="weight-chip">Medium 500</span>
+            <span class="weight-chip">Semibold 600</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Type scale -->
+    <div class="type-scale">
+      <div class="scale-row">
+        <span class="scale-row__tag">H1 · Display</span>
+        <span class="scale-row__sample s-h1">Design your wardrobe.</span>
+        <span class="scale-row__meta">Fraunces 300 · 72 / 76</span>
+      </div>
+      <div class="scale-row">
+        <span class="scale-row__tag">H2 · Section</span>
+        <span class="scale-row__sample s-h2">A room with a view.</span>
+        <span class="scale-row__meta">Fraunces 300 · 48 / 54</span>
+      </div>
+      <div class="scale-row">
+        <span class="scale-row__tag">H3 · Card</span>
+        <span class="scale-row__sample s-h3">Warm Walnut preset</span>
+        <span class="scale-row__meta">Fraunces 400 · 32 / 40</span>
+      </div>
+      <div class="scale-row">
+        <span class="scale-row__tag">H4 · UI</span>
+        <span class="scale-row__sample s-h4">Pick your finish</span>
+        <span class="scale-row__meta">Inter 500 · 22 / 28</span>
+      </div>
+      <div class="scale-row">
+        <span class="scale-row__tag">Body</span>
+        <span class="scale-row__sample s-body">Homstra ships custom wardrobes across Bangalore, Delhi, and Hyderabad in one to two weeks — designed online, delivered honest.</span>
+        <span class="scale-row__meta">Inter 400 · 17 / 27</span>
+      </div>
+      <div class="scale-row">
+        <span class="scale-row__tag">Eyebrow</span>
+        <span class="scale-row__sample s-small">Designed by you · Made in Bangalore</span>
+        <span class="scale-row__meta">Inter 500 · 11 / 16</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================= VOICE ========================= -->
+<section id="voice" class="page voice">
+  <span class="page-mark"><span class="dot"></span>06 · Voice</span>
+  <span class="page-number">08 / 12</span>
+
+  <div class="container">
+    <div class="eyebrow">Chapter 06</div>
+    <h2 class="section-title">How Homstra <em>talks</em>.</h2>
+    <p class="lede voice__intro">Warm, plain-spoken, occasionally dry. We write the way a good designer friend might explain their own home — knowledgeable, never precious, happy to skip the jargon.</p>
+
+    <div class="voice-attributes">
+      <div class="attr"><b>Calm</b><span>Never shouty. Never urgent without reason.</span></div>
+      <div class="attr"><b>Considered</b><span>Every claim is something we can back up.</span></div>
+      <div class="attr"><b>Confident</b><span>We know our craft. We don't hedge on it.</span></div>
+      <div class="attr"><b>Curious</b><span>We ask good questions. We invite good ones.</span></div>
+    </div>
+
+    <div class="voice__grid">
+      <div class="voice__col">
+        <h4 class="yes">We say</h4>
+        <p>Plain, human, a little editorial. The way a friend would describe a room.</p>
+        <ul>
+          <li>"Pick a vibe. The rest follows."</li>
+          <li>"Custom, not complicated."</li>
+          <li>"Design on the couch. Delivered in two weeks."</li>
+          <li>"We deliver in Bangalore, Delhi, and Hyderabad today."</li>
+          <li>"Main frame" — not "Carcass".</li>
+        </ul>
+      </div>
+      <div class="voice__col voice__col--no">
+        <h4 class="no">We don't say</h4>
+        <p>Showroom-speak, filler, urgency we can't justify.</p>
+        <ul>
+          <li>"Revolutionary smart-home furniture solutions."</li>
+          <li>"Limited offer! Book today!"</li>
+          <li>"Kindly do the needful."</li>
+          <li>"Elevate your living experience with bespoke cabinetry."</li>
+          <li>"Carcass, Melamine Faced Chipboard, etc." in customer-facing copy.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================= ICONS ========================= -->
+<section id="icons" class="page icons">
+  <span class="page-mark"><span class="dot"></span>07 · Iconography</span>
+  <span class="page-number">09 / 12</span>
+
+  <div class="container">
+    <div class="eyebrow">Chapter 07</div>
+    <h2 class="section-title">Line, not <em>noise</em>.</h2>
+    <p class="lede">A thin, single-weight line icon system. 1.4px stroke at 24px grid. Rounded terminals, generous interior air. No fills. Icons should read as drawings, not buttons.</p>
+
+    <div class="icons__grid">
+      <div class="icon-cell">
+        <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="1"/><line x1="3" y1="12" x2="21" y2="12"/><circle cx="9" cy="9" r="0.6" fill="currentColor" stroke="none"/><circle cx="9" cy="15" r="0.6" fill="currentColor" stroke="none"/></svg>
+        <span class="icon-cell__lbl">Wardrobe</span>
+      </div>
+      <div class="icon-cell">
+        <svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="1"/><line x1="4" y1="10" x2="20" y2="10"/><line x1="4" y1="15" x2="20" y2="15"/></svg>
+        <span class="icon-cell__lbl">Shelves</span>
+      </div>
+      <div class="icon-cell">
+        <svg viewBox="0 0 24 24"><path d="M4 20V8l8-4 8 4v12"/><rect x="9" y="13" width="6" height="7"/></svg>
+        <span class="icon-cell__lbl">Home</span>
+      </div>
+      <div class="icon-cell">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="16" y1="16" x2="21" y2="21"/></svg>
+        <span class="icon-cell__lbl">Search</span>
+      </div>
+      <div class="icon-cell">
+        <svg viewBox="0 0 24 24"><path d="M3 12h13M10 5l7 7-7 7"/></svg>
+        <span class="icon-cell__lbl">Continue</span>
+      </div>
+      <div class="icon-cell">
+        <svg viewBox="0 0 24 24"><path d="M20 12c0 4.4-8 10-8 10s-8-5.6-8-10a8 8 0 0116 0z"/><circle cx="12" cy="12" r="2.5"/></svg>
+        <span class="icon-cell__lbl">Deliver</span>
+      </div>
+      <div class="icon-cell">
+        <svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="1"/><line x1="3" y1="9" x2="21" y2="9"/></svg>
+        <span class="icon-cell__lbl">Drawer</span>
+      </div>
+      <div class="icon-cell">
+        <svg viewBox="0 0 24 24"><path d="M4 20h16M6 20V10l6-6 6 6v10"/></svg>
+        <span class="icon-cell__lbl">Room</span>
+      </div>
+      <div class="icon-cell">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><line x1="12" y1="7" x2="12" y2="12"/><line x1="12" y1="12" x2="16" y2="14"/></svg>
+        <span class="icon-cell__lbl">Timeline</span>
+      </div>
+      <div class="icon-cell">
+        <svg viewBox="0 0 24 24"><path d="M5 7l7-4 7 4v10l-7 4-7-4V7z"/><line x1="5" y1="7" x2="12" y2="11"/><line x1="12" y1="11" x2="19" y2="7"/><line x1="12" y1="11" x2="12" y2="21"/></svg>
+        <span class="icon-cell__lbl">Material</span>
+      </div>
+      <div class="icon-cell">
+        <svg viewBox="0 0 24 24"><path d="M3 6h18M3 12h18M3 18h18"/></svg>
+        <span class="icon-cell__lbl">Options</span>
+      </div>
+      <div class="icon-cell">
+        <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M9 12l2 2 4-4"/></svg>
+        <span class="icon-cell__lbl">Approved</span>
+      </div>
+    </div>
+
+    <div class="icons__principles">
+      <div class="icons__principle">
+        <b>Stroke · 1.4px</b>
+        <span>Consistent weight across the set. No tapered or animated strokes. Optically adjust on 16px usage only.</span>
+      </div>
+      <div class="icons__principle">
+        <b>24px grid · round terminals</b>
+        <span>Designed on a 24×24 canvas with 2px safe margin. Line endings are round. Joins are round. No pointy corners, ever.</span>
+      </div>
+      <div class="icons__principle">
+        <b>No fills</b>
+        <span>Icons read as drawings. If a shape needs emphasis, use Ember color — not a solid fill.</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================= PHOTOGRAPHY ========================= -->
+<section id="photo" class="page photo">
+  <span class="page-mark"><span class="dot"></span>08 · Photography</span>
+  <span class="page-number">10 / 12</span>
+
+  <div class="container">
+    <div class="eyebrow">Chapter 08</div>
+    <h2 class="section-title">Rooms,<br/>not <em>products</em>.</h2>
+    <p class="lede">We shoot (and render) furniture the way people actually live with it — soft daylight, a cup left on a surface, a book mid-sentence. Never the sterile catalogue shot.</p>
+
+    <div class="photo__grid">
+      <div class="shot shot--1 shot--tall shot--wide" data-label="Walnut · Warm wood"></div>
+      <div class="shot shot--2" data-label="Sage · Soft pastel"></div>
+      <div class="shot shot--3" data-label="Dusty rose · Soft pastel"></div>
+      <div class="shot shot--4" data-label="Powder blue"></div>
+      <div class="shot shot--5" data-label="Butter · Earthy"></div>
+      <div class="shot shot--6 shot--wide" data-label="Terracotta · Earthy"></div>
+      <div class="shot shot--8" data-label="Monochrome"></div>
+    </div>
+
+    <div class="photo__rules">
+      <div class="photo__rule">
+        <div class="n">01</div>
+        <h4>Daylight, not strobes</h4>
+        <p>Natural window light with soft shadows. 4000–5000K. Never harsh direct sun, never flash bounced off the ceiling.</p>
+      </div>
+      <div class="photo__rule">
+        <div class="n">02</div>
+        <h4>Lived-in, not staged</h4>
+        <p>A folded sweater on the shelf. Keys in a bowl. Something half-read. Rooms breathe when they show residue of a person.</p>
+      </div>
+      <div class="photo__rule">
+        <div class="n">03</div>
+        <h4>Crop with intent</h4>
+        <p>Full-bleed where the room matters. Tight crops on a hinge, a handle, a grain — never the middle-distance catalogue crop.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================= UI / COMPONENTS ========================= -->
+<section id="ui" class="page ui">
+  <span class="page-mark"><span class="dot"></span>09 · Digital</span>
+  <span class="page-number">11 / 12</span>
+
+  <div class="container">
+    <div class="eyebrow">Chapter 09</div>
+    <h2 class="section-title">On <em>screens</em>.</h2>
+    <p class="lede">A quiet, tactile UI system. Rounded pill buttons, generous line-height, pastel surfaces, Ember reserved for the one thing that matters on each screen.</p>
+
+    <div class="ui__grid">
+      <div class="ui-card">
+        <h4>Buttons</h4>
+        <div class="btn-row">
+          <button class="btn btn--primary">Create Project</button>
+          <button class="btn btn--secondary">Book Consultation</button>
+          <button class="btn btn--ghost">Learn more</button>
+        </div>
+        <div style="margin-top: 32px;">
+          <h4 style="margin-bottom: 16px;">Selection chips</h4>
+          <div class="chip-row">
+            <span class="chip chip--active">Minimal</span>
+            <span class="chip">Warm wood</span>
+            <span class="chip">Bold</span>
+            <span class="chip">Soft pastel</span>
+            <span class="chip">Monochrome</span>
+            <span class="chip">Earthy</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="ui-card" style="background: var(--porcelain);">
+        <h4>Preset card</h4>
+        <div class="preset-card">
+          <div class="preset-card__img"></div>
+          <div class="preset-card__name">Warm Walnut</div>
+          <div class="preset-card__meta">
+            <span class="dot-chip">Walnut laminate</span>
+            <span class="dot-chip">Matt finish</span>
+            <span class="dot-chip">Bar handles</span>
+          </div>
+          <div class="preset-card__price">Starts at ₹ 68,400</div>
+          <div style="margin-top: 20px;">
+            <button class="btn btn--primary" style="width: 100%; justify-content: center;">Use this as a starting point</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================= APPLICATIONS ========================= -->
+<section id="apps" class="page apps">
+  <span class="page-mark"><span class="dot"></span>10 · In The Wild</span>
+  <span class="page-number">12 / 12</span>
+
+  <div class="container">
+    <div class="eyebrow">Chapter 10</div>
+    <h2 class="section-title">The brand,<br/><em>dressed</em>.</h2>
+    <p class="lede">Previews of how Homstra shows up on a business card, a social post, a parcel on a doorstep, a tote bag, and the first screen of the website.</p>
+
+    <div class="apps__grid">
+      <!-- Business card -->
+      <div class="mock mock-card mock--wide">
+        <span class="mock__label">Business card</span>
+        <div class="bizcard">
+          <div>
+            <div class="nm">Kamal Reddy</div>
+            <div class="ti">Founder</div>
+          </div>
+          <div class="ct">
+            kamal@homstra.in<br/>
+            +91 98XXX 12345<br/>
+            homstra.in · Bangalore
+          </div>
+        </div>
+      </div>
+
+      <!-- Social post -->
+      <div class="mock mock-social">
+        <span class="mock__label">Instagram post</span>
+        <div class="social-post">
+          <img src="./assets/logo-symbol.svg" alt="" class="sym" />
+          <div class="title">Design your<br/><em>wardrobe</em>, on a Sunday.</div>
+          <div class="handle">@homstra · homstra.in</div>
+        </div>
+      </div>
+
+      <!-- Parcel -->
+      <div class="mock mock-pack">
+        <span class="mock__label">Packaging tape</span>
+        <div class="parcel">
+          <div class="parcel-tape">
+            <span>Homstra · Designed by you · Homstra · Designed by you · Homstra · Designed by you</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tote -->
+      <div class="mock mock-tote">
+        <span class="mock__label">Tote</span>
+        <div class="tote">
+          <img src="./assets/logo-symbol.svg" alt="" />
+          <div class="wd">Homstra</div>
+        </div>
+      </div>
+
+      <!-- Web -->
+      <div class="mock mock-web">
+        <span class="mock__label">Website hero</span>
+        <div class="web-frame">
+          <div class="web-bar"><i></i><i></i><i></i></div>
+          <div class="web-body">
+            <img src="./assets/logo-symbol.svg" alt="" class="logo-mini" />
+            <h3>A wardrobe,<br/><em>finally</em> yours.</h3>
+            <p>Design online. Delivered in two weeks to Bangalore, Delhi, and Hyderabad.</p>
+            <span class="cta">Create Project</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========================= CLOSING ========================= -->
+<section class="closing">
+  <div class="closing__top">
+    <span>Homstra · Brand Book v1.0</span>
+    <span>Thank you</span>
+  </div>
+
+  <div class="closing__center">
+    <img src="./assets/logo-symbol.svg" alt="" class="closing__sym" />
+    <h2 class="closing__title">Designed by <em>you.</em><br/>Made to <em>last.</em></h2>
+    <p class="closing__signoff">— The Tandemloop team, with love from Bangalore.</p>
+  </div>
+
+  <div class="closing__bottom">
+    <span>© 2026 Homstra</span>
+    <span>hello@homstra.in</span>
+  </div>
+</section>
+
+</body>
+</html>
